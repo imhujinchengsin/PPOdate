@@ -1,0 +1,27 @@
+Kit apps /home/raise/miniconda3/envs/tron2_lab/lib/python3.11/site-packages/isaacsim/apps
+=== 2026-12-21 16:31:38 ECHO head 74905c228ad2b0e45d2444f5e7c44f9a5ed282ae (74905c22) on ppo-baseline in /home/raise/Workspaces/Perceptive-tron2A-Parkour
+=== ECHO python scripts/rsl_rl/train.py --task Isaac-Limx-WF-TRON2A-Generator-IKPrior-Terrain-SDF-Clean-MTop040-Scratch-PPO-v0 --num_envs 4096 --headless --seed 42 --resume True --checkpoint_path /home/raise/Workspaces/Perceptive-tron2A-Parkour/checkpoints/ppo_baseline_stage1/model_5000.pt --max_iterations 10000 --run_name ppo_baseline_stage2_s42
+=== ECHO experiment wf_tron_2a_generator_ik_prior_terrain_ppo_baseline_step_ts_v2_supermimic; seed 42; 5000 -> 15000; log /home/raise/Workspaces/Perceptive-tron2A-Parkour/logs/work/ppo_baseline/train_ppo_baseline_stage2_s42.log; VRAM /home/raise/Workspaces/Perceptive-tron2A-Parkour/logs/work/ppo_baseline/gpu_ppo_baseline_stage2_s42.csv; occupancy /home/raise/Workspaces/Perceptive-tron2A-Parkour/logs/work/ppo_baseline/occupancy_ppo_baseline_stage2_s42.csv
+=== ECHO full suite /home/raise/Workspaces/Perceptive-tron2A-Parkour/logs/work/ppo_baseline/full_tests_74905c22.log: 1970 passed, 3 skipped, 2 warnings in 518.08s (0:08:38)
+=== ECHO card NVIDIA GeForce RTX 5090 D v2, 580.196.07, 24455 MiB
+=== ECHO train pid 2896611
+=== ECHO OK envs 4096
+=== ECHO OK environment seed 42
+=== ECHO OK iterations 5000 -> 15000
+=== ECHO OK schedules synced at 5000
+=== ECHO OK swing residual charged
+=== ECHO OK fall paid by the environment
+=== ECHO OK SHIFT's mirror loss
+=== ECHO OK SHIFT's gamma, lambda, critic
+=== ECHO OK std by column under caps
+=== ECHO OK terrain SDF
+=== ECHO OK course 3734 pairs
+=== ECHO OK no SM_PROF in the environment of 2896611 or in the log
+=== ECHO OK started from model_5000
+=== ECHO OK Stage 1's critic, statistics over
+=== ECHO OK std at its start by group
+=== ECHO OK critic warm-up lr 2.00e-04 to 5500
+=== ECHO OK PPO's lr from 1.00e-05
+=== ECHO OK critic alone to 5500
+=== ECHO OK first row, the critic alone at 2.00e-04
+=== 2026-12-22 07:06:43 exit code: 0
